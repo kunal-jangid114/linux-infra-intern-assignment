@@ -1,0 +1,6 @@
+[Unit]
+Description=Infra Maintenance Service
+
+[Service]
+Type=oneshot
+ExecStart=/home/infraadmin/linux-infra-intern-assignment/scripts/maintenance.sh
